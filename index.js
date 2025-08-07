@@ -87,3 +87,7 @@ app.delete("/posts/:id", (req, res) => {
     data.posts = data.posts.filter((p) => p.id !== id);
     res.redirect("/posts");
 });
+app.get("/", (req, res) => {
+    res.redirect("/posts");
+});
+
